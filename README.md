@@ -45,15 +45,6 @@ Customer churn is one of the biggest challenges for telecom companies. This proj
 - Joblib
 
 ---
-
-## 🤖 Machine Learning Models
-
-The following models were trained and evaluated:
-
-- Logistic Regression
-- Random Forest ⭐
-- XGBoost
-
 ## 🤖 Machine Learning Models
 
 The following models were trained and evaluated:
