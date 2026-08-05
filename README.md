@@ -54,15 +54,23 @@ The following models were trained and evaluated:
 - Random Forest ⭐
 - XGBoost
 
+## 🤖 Machine Learning Models
+
+The following models were trained and evaluated:
+
+- Logistic Regression ⭐
+- Random Forest
+- XGBoost
+
 ### 📊 Model Performance
 
 | Model | Accuracy |
-|--------|----------|
-| Logistic Regression | **78.75%** |
-| ⭐ Random Forest | **79.25%** |
-| XGBoost | **76.97%** |
+|--------|---------:|
+| Logistic Regression | **81.69%** |
+| Random Forest | **79.56%** |
+| XGBoost | **79.21%** |
 
-**Best Model:** Random Forest
+**🏆 Best Model:** Logistic Regression (81.69%)
 
 ---
 
