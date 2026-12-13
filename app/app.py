@@ -107,7 +107,7 @@ with m1:
     st.metric("🤖 Model", "Logistic Regression")
 
 with m2:
-    st.metric("📂 Dataset", "7032 Records")
+    st.metric("📂 Dataset", "7043 Records")
 
 with m3:
     st.metric("🎯 Problem", "Binary Classification")
