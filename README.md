@@ -145,7 +145,7 @@ streamlit run app/app.py
 
 - Successfully built a Customer Churn Prediction model.
 - Compared three Machine Learning algorithms.
-- Random Forest achieved the highest accuracy (**79.25%**).
+- Logistic regression achieved the highest accuracy (**81.69**).
 - Developed a Streamlit web application for real-time predictions.
 
 ---
